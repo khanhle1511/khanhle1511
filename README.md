@@ -1,44 +1,40 @@
-# Hi there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="29px">
+# Lê Trần Viết Khánh
 
-## 🚀 About Me
+**QA/QC Engineer (Fresher) | Manual & Automation Testing | Web & Mobile**
 
-🎓 I am **Lê Trần Viết Khánh**, a **QA/QC** fresher and a **fourth-year student** at **Ton Duc Thang University**, majoring in **Computer Science – Information Technology**. Honorable Mention – **Ton Duc Thang University (TDTU) Startup Competition**.
+Final-year Computer Science student at Ton Duc Thang University (graduating Summer 2027), based in Ho Chi Minh City. I test a live coaching marketplace and two mobile apps published on Google Play and the App Store.
 
-👨‍💻 Passionate QA Fresher with a background in **Web & Mobile** development. Focused on mastering **Manual Testing** with a clear goal toward **Automation**. Eager to apply analytical skills and **SDLC** knowledge to ensure high-quality software delivery.
+## Experience
 
-💼 Currently working as **QC** at **Finbo** (Personal Finance Management App) — _January 2026 – Present_:
-- Designed and executed test cases for complex financial logic (**balance calculations**, **recurring transactions**, and **negative value handling**).
-- Conducted **UI/UX testing** against **Figma** mockups and managed the full **bug life cycle** via **Jira**.
-- Collaborated with developers to reproduce and resolve bugs, actively proposing **UX improvements** for a smoother data entry flow.
+**Coach on Tap** - coaching marketplace (Web + Flutter mobile app)
 
-🧪 Projects:
-- **Start-up Project: Car & Motorbike Parking Management System** | QA/QC — _Platform with dynamic pricing, slot alerts, and strict RBAC._ Executed **functional & RBAC testing** (APK locator, hardware fallbacks), preventing unauthorized data access. Collaborated with Devs to resolve **10+ Critical/Major** pricing calculation bugs before launch.
-- **End-term Project: F&B Order Management Web App (iPOS-inspired)** | QC — _Web POS handling table-side ordering, customizations, discounts, and KDS sync._ Tested complex business logic (**discount validation**, **custom notes**) and **cross-device UI consistency**. Validated real-time **Staff-to-Kitchen (KDS) sync** and resolved critical order calculation bugs.
+- **Freelance QA/QC (Remote)**, 11/2026 - Present
+  - Manual testing of Web and Mobile features, with bug reports in Jira
+  - Run the Playwright + Cucumber (BDD) E2E suite and separate real product bugs from flaky tests
+  - Write and maintain Gherkin scenarios with AI assistance (Claude Code)
+  - Directed the build of a team E2E runner portal on Cloudflare (code written by AI)
+- **QA/QC Intern**, 07/2026 - 10/2026
+  - Manual functional and UI testing, bug reports in Jira, regression testing before each release
 
-## 🛠️ Skills
+## Projects
 
-### Testing Methodologies
+| Project | What it is | Role / Result |
+|---|---|---|
+| [Hibi (HibiDay)](https://play.google.com/store/apps/details?id=vn.tidyday.app) | Task-planning app with AI, on Google Play and the App Store | QA + Android E2E with WebdriverIO and Appium |
+| [Ốc Ơi](https://play.google.com/store/apps/details?id=vn.ocoi.app) | Rental-property management app, on Google Play and the App Store | QA/Test, ASO proposal, intro website (Next.js, AI-generated) |
+| [MIO (Make It Organized)](https://makeitorganized.netlify.app/) | Surplus-food distribution platform | Honorable Mention, TDTU Startup Competition |
+| Tools MUSE | AI video generation and social-post planning tool | Product direction and testing; code written by AI |
+| Finbo | Personal finance mobile app | QC, 01/2026 - 08/2026 |
+| Parking Management System | University start-up project | QA/QC: functional and RBAC testing |
 
-![functional](https://img.shields.io/badge/Functional_Testing-2E7D32?style=for-the-badge)
-![rbac](https://img.shields.io/badge/RBAC-6A1B9A?style=for-the-badge)
-![integration](https://img.shields.io/badge/Integration_Testing-1565C0?style=for-the-badge)
-![e2e](https://img.shields.io/badge/E2E_Testing-C62828?style=for-the-badge)
-![uiux](https://img.shields.io/badge/UI%2FUX_Verification-EF6C00?style=for-the-badge)
-![bug-life-cycle](https://img.shields.io/badge/Bug_Life_Cycle_Management-37474F?style=for-the-badge)
+## Skills
 
-### Tools & Platforms
+- **Testing:** manual, functional, regression, E2E, UI/UX vs Figma, RBAC, test case design, bug life cycle
+- **Automation:** Playwright, Cucumber (BDD, Gherkin), WebdriverIO, Appium
+- **Tools:** Jira, Git, command line, Postman (API testing), Figma, Android emulator, adb
+- **AI tools:** Claude Code, Codex, Antigravity, Grok, Muse AI
+- **Database:** SQL (coursework)
 
-![jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![mcp](https://img.shields.io/badge/MCP_(Logic_auditing)-000000?style=for-the-badge)
+## Contact
 
-### Technical Knowledge
-
-![sdlc](https://img.shields.io/badge/SDLC-455A64?style=for-the-badge)
-![web](https://img.shields.io/badge/Web-1976D2?style=for-the-badge&logo=Google-chrome&logoColor=white)
-![mobile](https://img.shields.io/badge/Mobile-388E3C?style=for-the-badge&logo=android&logoColor=white)
-
-## 🔗 Links
-
-[![github](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/khanhle1511)
-[![gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:letranvietkhanh@gmail.com)
+letranvietkhanh@gmail.com
